@@ -1,0 +1,124 @@
+@font-face {
+  font-family: 'Granadia';
+  src: url('../fonts/Granadia-Bold.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Granadia';
+  src: url('../fonts/Granadia-Book.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+body {
+  font-family: 'Granadia', sans-serif;
+  direction: rtl;
+   background-color: #2d3041;
+   background: linear-gradient(45deg, #000000, #2d3041);
+   
+}
+a{
+   text-decoration: none;
+}
+
+.project {
+   padding-top: 14px;
+    color: white;
+}
+
+.project h5{
+    font-size: 10px;
+    border: 1px solid #7aecab;
+    width: 90px;
+    text-align: center;
+    padding: 6px;
+    border-radius: 27px;
+    color: #7aecab ;
+}
+
+.first {
+    padding-top: 100px;
+}
+.first .row {
+    display: flex;
+    align-items: flex-start;
+}
+svg.svg-inline--fa.fa-circle-info {
+    color: #7aecab;
+}
+
+.first ul {
+    list-style: unset !important;
+    line-height: 3;
+}
+.first ul li{
+  font-weight: bold;
+}
+.detalis {
+    padding: 23px;
+    background: #282a3a;
+    border-radius: 16px;
+    width: 86%;
+}
+.detalis h2{
+  font-size: 20px;
+    background: #222431;
+    padding: 13px;
+    border-radius: 12px;
+    color: #7aecab;
+}
+.detalis h4 {
+    font-size: 13px;
+    color: #a8a5a5;
+}
+.detalis p.complete {
+    border-radius: 6px;
+    background: #7aecab54;
+    width: 81px;
+    padding: 7px;
+    text-align: center;
+    color: #7aecab;
+}
+.language {
+    display: flex;
+    gap: 15px;
+}
+.language p{
+  background-color: #436a5f;
+    padding: 3px 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+
+.photo-work {
+  padding-top: 102px;
+  margin: auto;
+  text-align: center;
+  width: 100%;
+}
+
+.photo-work img {
+  width: 100%;
+  margin-bottom: 30px;
+  border-radius: 11px;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease-out;
+}
+
+.photo-work img.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.adress{
+    background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url(../img/brand\ corner\ \(3\)_page-0001.jpg);
+  background-size: cover;
+  background-position: center;
+  padding: 68px;
+  border-radius: 13px;
+}
